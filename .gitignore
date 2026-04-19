@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+model.pkl
+cleaned_data.csv
+ecommerce_data.csv
+*.pbix
